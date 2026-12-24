@@ -10,52 +10,17 @@ A responsive food ordering web app built with React.js.
 - Fully responsive design
 
 ## Tech Stack
-- React.js (with Hooks - useState)
+- React + TypeScript (Vite)
+- Node.js + Express REST API (TypeScript)
 - HTML5 & CSS3
 - JavaScript (ES6+)
 - Reusable component architecture
 
-## How to Run
-
-### Step 1 - Install Node.js
-Download from: https://nodejs.org (choose LTS version)
-
-### Step 2 - Open terminal in this folder
+## How to Run (2 terminals)
 ```
-cd foodieshub
+npm install && npm run dev
+cd server && npm install && npm run dev
 ```
-
-### Step 3 - Install dependencies
-```
-npm install
-```
-
-### Step 4 - Start the app
-```
-npm start
-```
-
-The app will open at http://localhost:3000
-
-## Project Structure
-```
-foodieshub/
-├── public/
-│   └── index.html
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── SearchBar.jsx
-│   │   ├── CategoryFilter.jsx
-│   │   ├── FoodCard.jsx
-│   │   ├── FoodGrid.jsx
-│   │   └── Cart.jsx
-│   ├── data/
-│   │   └── menuData.js
-│   ├── App.jsx
-│   ├── index.js
-│   └── index.css
-└── package.json
-```
+App: http://localhost:5173
 
 ## Made by Kajal Rani
