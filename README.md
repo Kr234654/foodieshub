@@ -1,26 +1,40 @@
 # 🍽️ FoodiesHub
 
-A responsive food ordering web app built with React.js.
+A full-stack food ordering app built with React, TypeScript, Node.js and Express.
+
+**Live Demo:** https://magnificent-kataifi-3b0819.netlify.app
 
 ## Features
-- Real-time search across all menu items
-- Category filter (Pizza, Biryani, Burger, Snacks, etc.)
-- Add to cart with quantity controls
-- Order placement with success message
-- Fully responsive design
+- Real-time search across menu items
+- Category filters
+- Cart with quantity controls
+- Menu served by a REST API
+- Order total calculated and validated on the server
+- Responsive design
 
 ## Tech Stack
-- React + TypeScript (Vite)
-- Node.js + Express REST API (TypeScript)
-- HTML5 & CSS3
-- JavaScript (ES6+)
-- Reusable component architecture
+- **Frontend:** React, TypeScript, Vite, CSS3
+- **Backend:** Node.js, Express, TypeScript
+- **Deployment:** Netlify (frontend), Render (backend)
 
-## How to Run (2 terminals)
+## API
+| Method | Route | Description |
+|---|---|---|
+| GET | `/api/menu` | Returns the menu |
+| POST | `/api/orders` | Body: `{ "items": [{ "id": 1, "qty": 2 }] }`; returns `orderId` and `total` |
+
+## Run Locally
+Backend (terminal 1):
 ```
-npm install && npm run dev
-cd server && npm install && npm run dev
+cd server
+npm install
+npm run dev
 ```
-App: http://localhost:5173
+Frontend (terminal 2, project root):
+```
+npm install
+npm run dev
+```
+Open http://localhost:5173
 
 ## Made by Kajal Rani
